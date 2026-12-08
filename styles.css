@@ -224,3 +224,19 @@ td.acct{font-weight:600}
 @container sect (max-width:560px){
   .video-grid.n3{grid-template-columns:minmax(0,1fr)}
 }
+
+/* economics download */
+.download{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:1.4em 0 .2em;padding:18px 22px;border:1.5px solid #c7d2fe;background:linear-gradient(135deg,#eef2ff,#f0fdfa);border-radius:12px}
+.download strong{display:block;font-size:1.05rem}
+.download span{color:var(--muted);font-size:.9rem}
+.dl-btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.dl-btn::before{content:"↓";font-weight:700}
+.dl-btn:hover{background:#4338ca}
+/* scenario table */
+.scen th,.scen td{text-align:right;white-space:nowrap}
+.scen th:first-child,.scen td:first-child{text-align:left;font-weight:600}
+.scen th.base,.scen td.base{background:#eef2ff;font-weight:700;color:#3730a3}
+.scen tr.emph-row td{border-top:2px solid #c7d2fe}
+#intro .watch{margin-top:0;padding-top:0;border-top:0}
+@media (max-width:560px){.scen th,.scen td{padding:8px 7px;font-size:.8rem}.scen th{letter-spacing:0}}
+@media (max-width:560px){.scen td:first-child{white-space:normal;min-width:120px}}
